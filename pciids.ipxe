@@ -4495,19 +4495,19 @@ goto 1002
 set dev Bishop [Xbox One S APU]
 goto 1002
 :10029920
-set dev Liverpool [Playstation 4 APU]
+set dev Liverpool [Starsha]
 goto 1002
 :10029921
 set dev Liverpool HDMI/DP Audio Controller
 goto 1002
 :10029922
-set dev Starshp
+set dev Liverpool+ [Starsha]
 goto 1002
 :10029923
-set dev Starsha2 [Kingston/Clayton]
+set dev Liverpool2 [Starsha2]
 goto 1002
 :10029924
-set dev Gladius
+set dev Gladius [Roma]
 goto 1002
 :10029925
 set dev Kingston/Clayton/Jupiter/Gladius/Montego HDMI Controller
@@ -5583,6 +5583,27 @@ goto 1022
 :10221103
 set dev K8 [Athlon64/Opteron] Miscellaneous Control
 goto 1022
+:10221105
+set dev Venice SP7 IOMMU
+goto 1022
+:10221106
+set dev Venice SP7 RCEC
+goto 1022
+:10221107
+set dev Venice SP7 PCIe Dummy Host Bridge
+goto 1022
+:10221108
+set dev Venice SP7 PCIe/CXL GPP Bridge
+goto 1022
+:10221109
+set dev Venice SP7 PCIe GPP Bridge
+goto 1022
+:1022110a
+set dev Venice SP7 PCIe DDR-SSB Tunnel
+goto 1022
+:1022110b
+set dev Venice SP7 Root Complex
+goto 1022
 :10221110
 set dev Krackan Internal PCIe GPP Bridge 0 to Bus A
 goto 1022
@@ -5733,6 +5754,30 @@ goto 1022
 :1022124f
 set dev Krackan Data Fabric; Function 7
 goto 1022
+:10221278
+set dev Venice SP8 Data Fabric; Function 0
+goto 1022
+:10221279
+set dev Venice SP8 Data Fabric; Function 1
+goto 1022
+:1022127a
+set dev Venice SP8 Data Fabric; Function 2
+goto 1022
+:1022127b
+set dev Venice SP8 Data Fabric; Function 3
+goto 1022
+:1022127c
+set dev Venice SP8 Data Fabric; Function 4
+goto 1022
+:1022127d
+set dev Venice SP8 Data Fabric; Function 5
+goto 1022
+:1022127e
+set dev Venice SP8 Data Fabric; Function 6
+goto 1022
+:1022127f
+set dev Venice SP8 Data Fabric; Function 7
+goto 1022
 :102212b8
 set dev Strix Halo Data Fabric; Function 0
 goto 1022
@@ -5780,6 +5825,30 @@ set dev Turin Data Fabric; Function 6
 goto 1022
 :102212c7
 set dev Turin Data Fabric; Function 7
+goto 1022
+:102212c8
+set dev Venice SP7 Data Fabric; Function 0
+goto 1022
+:102212c9
+set dev Venice SP7 Data Fabric; Function 1
+goto 1022
+:102212ca
+set dev Venice SP7 Data Fabric; Function 2
+goto 1022
+:102212cb
+set dev Venice SP7 Data Fabric; Function 3
+goto 1022
+:102212cc
+set dev Venice SP7 Data Fabric; Function 4
+goto 1022
+:102212cd
+set dev Venice SP7 Data Fabric; Function 5
+goto 1022
+:102212ce
+set dev Venice SP7 Data Fabric; Function 6
+goto 1022
+:102212cf
+set dev Venice SP7 Data Fabric; Function 7
 goto 1022
 :102212f8
 set dev Phoenix2 Data Fabric; Function 0
@@ -7266,11 +7335,68 @@ goto 1022
 :10221719
 set dev Family 12h/14h Processor Function 7
 goto 1022
+:102217d0
+set dev Venice Internal PCIe GPP Bridge to Bus [D:C]
+goto 1022
+:102217d1
+set dev Venice PCIe Dummy Function
+goto 1022
+:102217d2
+set dev Venice SP7 USB 3.2 xHCI
+goto 1022
+:102217d3
+set dev Venice PCIe Dummy Function
+goto 1022
+:102217d4
+set dev Venice Primary PCIe NTV/vNTB
+goto 1022
+:102217d5
+set dev Venice Secondary PCIe vNTB
+goto 1022
+:102217d6
+set dev Venice SDXI DACC
+goto 1022
+:102217d7
+set dev Venice NTB
+goto 1022
+:102217d8
+set dev Venice ASP
+goto 1022
+:102217d9
+set dev Venice SDXI DACC VF
+goto 1022
 :102217e0
 set dev Strix/Krackan/Strix Halo CCP/ASP
 goto 1022
 :102217f0
 set dev Strix/Krackan/Krackan2/Strix Halo Neural Processing Unit
+goto 1022
+:10221b30
+set dev Venice SP8 Root Complex
+goto 1022
+:10221b31
+set dev Venice SP8 IOMMU
+goto 1022
+:10221b32
+set dev Venice SP8 RCEC
+goto 1022
+:10221b33
+set dev Venice SP8 PCIe Dummy Host Bridge
+goto 1022
+:10221b34
+set dev Venice SP8 PCIe/CXL GPP Bridge
+goto 1022
+:10221b35
+set dev Venice SP8 PCIe GPP Bridge
+goto 1022
+:10221b36
+set dev Venice SP8 PCIe DDR-SSB Tunnel
+goto 1022
+:10221b37
+set dev Venice Internal PCIe GPP Bridge to Bus [F:E]
+goto 1022
+:10221b38
+set dev Venie SP8 USB 3.2 xHCI
 goto 1022
 :10222000
 set dev 79C97x [PCnet32 LANCE]
@@ -20210,6 +20336,9 @@ set dev AD102 [GeForce RTX 4090]
 goto 10de
 :10de2685
 set dev AD102 [GeForce RTX 4090 D]
+goto 10de
+:10de2687
+set dev AD102 [GeForce RTX 4080]
 goto 10de
 :10de2689
 set dev AD102 [GeForce RTX 4070 Ti SUPER]
@@ -49498,7 +49627,7 @@ goto 1ed2
 set dev RNGD
 goto 1ed2
 :1ed20002
-set dev RNGD-Plus
+set dev RNGD-P
 goto 1ed2
 :1ed22222
 set dev RNGD-S
@@ -51759,6 +51888,9 @@ goto 215e
 :2165
 set ven Dnotitia Inc.
 exit
+:2167
+set ven Belling Yoroo Tech Co.. Ltd.
+exit
 :2178
 set ven Baovix Technology Co., Ltd
 exit
@@ -51773,6 +51905,21 @@ set dev M.2 Gen4 NVMe SSD
 goto 2178
 :21785200
 set dev N500 M.2 Gen5 NVMe SSD
+goto 2178
+:2178e400
+set dev U.2 Gen4 SSD
+goto 2178
+:2178e410
+set dev U.2 Gen4 SSD
+goto 2178
+:2178e500
+set dev U.2 Gen5 SSD
+goto 2178
+:2178e510
+set dev U.2 Gen5 SSD
+goto 2178
+:2178e520
+set dev U.2 Gen5 SSD
 goto 2178
 :2178e600
 set dev U.2 Gen4 SSD
@@ -51789,6 +51936,39 @@ goto 2178
 :2178e830
 set dev U.2 Gen5 SSD
 goto 2178
+:217a
+set ven Huaxun Group Limited
+exit
+:217a0041
+set dev SharQ PCIE 4,0 1.92TB
+goto 217a
+:217a0042
+set dev PCIE 4.0 SSD 1.6TB
+goto 217a
+:217a0512
+set dev SHARQ 005 1600GB
+goto 217a
+:217a0513
+set dev SHARQ 005 1920GB
+goto 217a
+:217a0514
+set dev SQ005 U.2 SSD 3.2TB
+goto 217a
+:217a0515
+set dev SQ005 U.2 SSD 3.84TB
+goto 217a
+:217a0516
+set dev SQ005 U.2 SSD 6.4TB
+goto 217a
+:217a0517
+set dev SQ005 U.2 SSD 7.68TB
+goto 217a
+:217a0518
+set dev SQ005 U.2 SSD 12.8TB
+goto 217a
+:217a0519
+set dev SQ005 U.2 SSD 15.36TB
+goto 217a
 :21b4
 set ven Hunan Goke Microelectronics Co., Ltd
 exit
@@ -71787,8 +71967,14 @@ goto bdbd
 :bdbda139
 set dev Intensity Pro 4K
 goto bdbd
+:bdbda13a
+set dev Cintel Scanner
+goto bdbd
 :bdbda13b
 set dev DeckLink Micro Recorder
+goto bdbd
+:bdbda13c
+set dev Avid Artist DNxIO
 goto bdbd
 :bdbda13d
 set dev DeckLink 4K Pro
@@ -71814,6 +72000,9 @@ goto bdbd
 :bdbda144
 set dev DeckLink Mini Monitor 4K
 goto bdbd
+:bdbda147
+set dev Avid Artist DNxIQ
+goto bdbd
 :bdbda148
 set dev DeckLink SDI Micro
 goto bdbd
@@ -71822,6 +72011,63 @@ set dev DeckLink 8K Pro
 goto bdbd
 :bdbda14e
 set dev DeckLink Quad HDMI Recorder
+goto bdbd
+:bdbda14f
+set dev UltraStudio 4K Mini
+goto bdbd
+:bdbda150
+set dev Avid Artist DNxID
+goto bdbd
+:bdbda154
+set dev UltraStudio Monitor 3G
+goto bdbd
+:bdbda155
+set dev UltraStudio Recorder 3G
+goto bdbd
+:bdbda158
+set dev DeckLink Mini Monitor HD
+goto bdbd
+:bdbda159
+set dev DeckLink Mini Recorder HD
+goto bdbd
+:bdbda15c
+set dev DeckLink IP HD
+goto bdbd
+:bdbda15d
+set dev DeckLink IP HD Optical
+goto bdbd
+:bdbda15e
+set dev DeckLink IP/SDI HD
+goto bdbd
+:bdbda15f
+set dev DeckLink 8K Pro Mini
+goto bdbd
+:bdbda160
+set dev Media Player 10G
+goto bdbd
+:bdbda162
+set dev DeckLink IP 100G
+goto bdbd
+:bdbda163
+set dev ATEM Mini Extreme ISO G2
+goto bdbd
+:bdbda165
+set dev UltraStudio Mini Recorder 12G
+goto bdbd
+:bdbda166
+set dev UltraStudio Mini Monitor 12G
+goto bdbd
+:bdbda167
+set dev UltraStudio Mini Replay 12G
+goto bdbd
+:bdbda170
+set dev UltraStudio Express Monitor 3G
+goto bdbd
+:bdbda171
+set dev UltraStudio Express Recorder 3G
+goto bdbd
+:bdbda172
+set dev UltraStudio Express HD
 goto bdbd
 :bdbda1ff
 set dev eGPU RX580
