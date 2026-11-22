@@ -339,6 +339,9 @@ goto 01de
 :01de0002
 set dev Propolis PCI-PCI Bridge
 goto 01de
+:01de0003
+set dev Redhawk Communication Processor
+goto 01de
 :0200
 set ven Dell (wrong ID)
 exit
@@ -20331,6 +20334,9 @@ goto 10de
 :10de2681
 set dev AD102 [RTX TITAN Ada]
 goto 10de
+:10de2682
+set dev AD102 [GeForce RTX 4090 Ti]
+goto 10de
 :10de2684
 set dev AD102 [GeForce RTX 4090]
 goto 10de
@@ -29944,7 +29950,7 @@ goto 1344
 set dev 9650 PRO NVMe SSD
 goto 1344
 :134451ce
-set dev 9650 PRO NVMe SSD
+set dev 9650 MAX NVMe SSD
 goto 1344
 :13445404
 set dev 2210 NVMe SSD [Cobain]
@@ -34620,6 +34626,201 @@ goto 1425
 :1425688a
 set dev T62100-608a Unified Wire Ethernet Controller [VF]
 goto 1425
+:14257001
+set dev T7250 Unified Wire Ethernet Controller
+goto 1425
+:14257002
+set dev S7250 Unified Wire Ethernet Controller
+goto 1425
+:14257003
+set dev T7450 Unified Wire Ethernet Controller
+goto 1425
+:14257004
+set dev S7450 Unified Wire Ethernet Controller
+goto 1425
+:14257005
+set dev T72200 Unified Wire Ethernet Controller
+goto 1425
+:14257006
+set dev S72200 Unified Wire Ethernet Controller
+goto 1425
+:14257007
+set dev T72200-FH Unified Wire Ethernet Controller
+goto 1425
+:14257008
+set dev S71400 Unified Wire Ethernet Controller
+goto 1425
+:14257009
+set dev S7210-BT Unified Wire Ethernet Controller
+goto 1425
+:1425700d
+set dev S72200-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:1425700e
+set dev S7450-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:1425700f
+set dev S7410-BT-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:14257010
+set dev S7210-BT-A Unified Wire Ethernet Controller
+goto 1425
+:14257401
+set dev T7250 Unified Wire Ethernet Controller
+goto 1425
+:14257402
+set dev S7250 Unified Wire Ethernet Controller
+goto 1425
+:14257403
+set dev T7450 Unified Wire Ethernet Controller
+goto 1425
+:14257404
+set dev S7450 Unified Wire Ethernet Controller
+goto 1425
+:14257405
+set dev T72200 Unified Wire Ethernet Controller
+goto 1425
+:14257406
+set dev S72200 Unified Wire Ethernet Controller
+goto 1425
+:14257407
+set dev T72200-FH Unified Wire Ethernet Controller
+goto 1425
+:14257408
+set dev S71400 Unified Wire Ethernet Controller
+goto 1425
+:14257409
+set dev S7210-BT Unified Wire Ethernet Controller
+goto 1425
+:1425740d
+set dev S72200-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:1425740e
+set dev S7450-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:1425740f
+set dev S7410-BT-OCP3 Unified Wire Ethernet Controller
+goto 1425
+:14257410
+set dev S7210-BT-A Unified Wire Ethernet Controller
+goto 1425
+:14257501
+set dev T7250 Unified Wire Storage Controller
+goto 1425
+:14257502
+set dev S7250 Unified Wire Storage Controller
+goto 1425
+:14257503
+set dev T7450 Unified Wire Storage Controller
+goto 1425
+:14257504
+set dev S7450 Unified Wire Storage Controller
+goto 1425
+:14257505
+set dev T72200 Unified Wire Storage Controller
+goto 1425
+:14257506
+set dev S72200 Unified Wire Storage Controller
+goto 1425
+:14257507
+set dev T72200-FH Unified Wire Storage Controller
+goto 1425
+:14257508
+set dev S71400 Unified Wire Storage Controller
+goto 1425
+:14257509
+set dev S7210-BT Unified Wire Storage Controller
+goto 1425
+:1425750d
+set dev S72200-OCP3 Unified Wire Storage Controller
+goto 1425
+:1425750e
+set dev S7450-OCP3 Unified Wire Storage Controller
+goto 1425
+:1425750f
+set dev S7410-BT-OCP3 Unified Wire Storage Controller
+goto 1425
+:14257510
+set dev S7210-BT-A Unified Wire Storage Controller
+goto 1425
+:14257601
+set dev T7250 Unified Wire Storage Controller
+goto 1425
+:14257602
+set dev S7250 Unified Wire Storage Controller
+goto 1425
+:14257603
+set dev T7450 Unified Wire Storage Controller
+goto 1425
+:14257604
+set dev S7450 Unified Wire Storage Controller
+goto 1425
+:14257605
+set dev T72200 Unified Wire Storage Controller
+goto 1425
+:14257606
+set dev S72200 Unified Wire Storage Controller
+goto 1425
+:14257607
+set dev T72200-FH Unified Wire Storage Controller
+goto 1425
+:14257608
+set dev S71400 Unified Wire Storage Controller
+goto 1425
+:14257609
+set dev S7210-BT Unified Wire Storage Controller
+goto 1425
+:1425760d
+set dev S72200-OCP3 Unified Wire Storage Controller
+goto 1425
+:1425760e
+set dev S7450-OCP3 Unified Wire Storage Controller
+goto 1425
+:1425760f
+set dev S7410-BT-OCP3 Unified Wire Storage Controller
+goto 1425
+:14257610
+set dev S7210-BT-A Unified Wire Storage Controller
+goto 1425
+:14257801
+set dev T7250 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257802
+set dev S7250 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257803
+set dev T7450 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257804
+set dev S7450 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257805
+set dev T72200 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257806
+set dev S72200 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257807
+set dev T72200-FH Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257808
+set dev S71400 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257809
+set dev S7210-BT Unified Wire Ethernet Controller [VF]
+goto 1425
+:1425780d
+set dev S72200-OCP3 Unified Wire Ethernet Controller [VF]
+goto 1425
+:1425780e
+set dev S7450-OCP3 Unified Wire Ethernet Controller [VF]
+goto 1425
+:1425780f
+set dev S7410-BT-OCP3 Unified Wire Ethernet Controller [VF]
+goto 1425
+:14257810
+set dev S7210-BT-A Unified Wire Ethernet Controller [VF]
+goto 1425
 :1425a000
 set dev PE10K Unified Wire Ethernet Controller
 goto 1425
@@ -38536,7 +38737,7 @@ goto 15b3
 set dev Spectrum-7 RMA
 goto 15b3
 :15b302a6
-set dev OrionR
+set dev OrionR Flash Recovery
 goto 15b3
 :15b302a7
 set dev OrionR RMA
@@ -38546,6 +38747,12 @@ set dev Spectrum-8 in Flash Recovery Mode
 goto 15b3
 :15b302a9
 set dev Spectrum-8 RMA
+goto 15b3
+:15b302aa
+set dev OrionC Flash Recovery
+goto 15b3
+:15b302ab
+set dev OrionC RMA
 goto 15b3
 :15b31002
 set dev MT25400 Family [ConnectX-2 Virtual Function]
@@ -38882,6 +39089,9 @@ set dev Arcus3
 goto 15b3
 :15b3b204
 set dev OrionR
+goto 15b3
+:15b3b205
+set dev OrionC
 goto 15b3
 :15b3c2d1
 set dev BlueField DPU Family Auxiliary Communication Channel [BlueField Family]
@@ -43818,6 +44028,9 @@ goto 1987
 :19875031
 set dev PS5031-E31T PCIe5 NVMe Controller
 goto 1987
+:19875033
+set dev PS5033-E33T PCIe4 NVMe Controller
+goto 1987
 :19875037
 set dev PS5037-E37T PCIe5 NVMe Controller (DRAM-less)
 goto 1987
@@ -46086,6 +46299,9 @@ exit
 :1bf51000
 set dev G7200 series U.2 NVMe SSD
 goto 1bf5
+:1bf5e040
+set dev ArmourDrive NVMe SSD (DRAM-less)
+goto 1bf5
 :1bfc
 set ven Duagon AG
 exit
@@ -46658,6 +46874,9 @@ set dev SM2P41C8 NVMe SSD (DRAM-less)
 goto 1cc1
 :1cc141d3
 set dev SM2P41D3 NVMe SSD (DRAM-less)
+goto 1cc1
+:1cc141d8
+set dev SM2P41D8Q NVMe SSD (DRAM-less)
 goto 1cc1
 :1cc15236
 set dev XPG GAMMIX S70 BLADE NVMe SSD
@@ -57351,6 +57570,45 @@ goto 8086
 :808618a1
 set dev C4XXX Series QAT Virtual Function
 goto 8086
+:808618a2
+set dev Ice Lake-D PCH PCIe Cluster 2 Root Port 11
+goto 8086
+:808618a4
+set dev Ice Lake-D PCH PCIe Cluster 0 Root Port 0
+goto 8086
+:808618a5
+set dev Ice Lake-D PCH PCIe Cluster 0 Root Port 1
+goto 8086
+:808618a6
+set dev Ice Lake-D PCH PCIe Cluster 0 Root Port 2
+goto 8086
+:808618a7
+set dev Ice Lake-D PCH PCIe Cluster 0 Root Port 3
+goto 8086
+:808618a8
+set dev Ice Lake-D PCH PCIe Cluster 1 Root Port 4
+goto 8086
+:808618a9
+set dev Ice Lake-D PCH PCIe Cluster 1 Root Port 5
+goto 8086
+:808618aa
+set dev Ice Lake-D PCH PCIe Cluster 1 Root Port 6
+goto 8086
+:808618ab
+set dev Ice Lake-D PCH PCIe Cluster 1 Root Port 7
+goto 8086
+:808618ac
+set dev Ice Lake-D Host SMBus Controller
+goto 8086
+:808618ad
+set dev Ice Lake-D PCH PCIe Cluster 2 Root Port 8
+goto 8086
+:808618ae
+set dev Ice Lake-D PCH PCIe Cluster 2 Root Port 9
+goto 8086
+:808618af
+set dev Ice Lake-D PCH PCIe Cluster 2 Root Port 10
+goto 8086
 :808618b3
 set dev Atom Processor P5xxx Series SATA Controller
 goto 8086
@@ -57360,8 +57618,29 @@ goto 8086
 :808618d3
 set dev Atom Processor P5xxx Series MEI Controller
 goto 8086
+:808618d4
+set dev Ice Lake-D MEI Controller
+goto 8086
 :808618d6
 set dev Atom Processor P5xxx Series MEI Controller
+goto 8086
+:808618d8
+set dev Ice Lake-D HSUART
+goto 8086
+:808618da
+set dev Ice Lake-D Virtual Root Port for Intel QAT
+goto 8086
+:808618db
+set dev Ice Lake-D eMMC Controller
+goto 8086
+:808618dc
+set dev Ice Lake-D LPC/eSPI Controller
+goto 8086
+:808618dd
+set dev Ice Lake-D PCH Bridge Control
+goto 8086
+:808618de
+set dev Ice Lake-D PMC
 goto 8086
 :808618df
 set dev Atom Processor P5xxx Series SMBus Controller
@@ -57377,6 +57656,9 @@ set dev 200xx Series QAT
 goto 8086
 :808618ef
 set dev 200xx Series QAT Virtual Function
+goto 8086
+:808618f2
+set dev Ice Lake-D SATA Controller
 goto 8086
 :808618f3
 set dev Atom Processor P5xxx Series SATA Controller
@@ -61891,6 +62173,9 @@ goto 8086
 set dev Ice Lake PCU Registers
 goto 8086
 :8086345e
+set dev Ice Lake PCU Registers
+goto 8086
+:8086345f
 set dev Ice Lake PCU Registers
 goto 8086
 :8086347a
@@ -72809,6 +73094,9 @@ set dev 2000MT
 goto edd8
 :edd8a0a9
 set dev 2000MI
+goto edd8
+:edd8a0b1
+set dev 2000MI+ (Quadro64)
 goto edd8
 :efab
 set ven Enfabrica
