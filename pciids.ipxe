@@ -39075,6 +39075,9 @@ goto 15b3
 :15b3a2df
 set dev BF4 Family integrated network controller [BlueField-4 integrated network controller]
 goto 15b3
+:15b3a2e2
+set dev BF5 Family integrated network controller [BlueField-5 integrated network controller]
+goto 15b3
 :15b3b200
 set dev ArcusE
 goto 15b3
@@ -39110,6 +39113,9 @@ set dev MT43244 BlueField-3 SoC Management Interface
 goto 15b3
 :15b3c2d6
 set dev BF4 Family Management Interface [BlueField-4 SoC Management Interface]
+goto 15b3
+:15b3c2d7
+set dev BF5 Family Management Interface [BlueField-5 SoC Management Interface]
 goto 15b3
 :15b3c738
 set dev MT51136
@@ -50904,6 +50910,9 @@ exit
 :1f9d0001
 set dev Europa AIPU
 goto 1f9d
+:1f9d0002
+set dev Titania AIPU
+goto 1f9d
 :1f9d1100
 set dev Metis AIPU (rev 02)
 goto 1f9d
@@ -52158,11 +52167,53 @@ goto 2178
 :217a
 set ven Huaxun Group Limited
 exit
+:217a0031
+set dev SQ9A4 M.2 SSD 480GB
+goto 217a
+:217a0032
+set dev SQ9A4 M.2 SSD 960GB
+goto 217a
+:217a0033
+set dev SQ9A4 M.2 SSD 1600GB
+goto 217a
+:217a0034
+set dev SQ9A4 M.2 SSD 1920GB
+goto 217a
+:217a0035
+set dev SQ9A4 M.2 SSD 3200GB
+goto 217a
+:217a0036
+set dev SQ9A4 M.2 SSD 3840GB
+goto 217a
+:217a0037
+set dev SQ9A4 M.2 SSD 6400GB
+goto 217a
+:217a0038
+set dev SQ9A4 M.2 SSD 7680GB
+goto 217a
 :217a0041
-set dev SharQ PCIE 4,0 1.92TB
+set dev SharQ 9A4 PCIE4.0 1600GB
 goto 217a
 :217a0042
-set dev PCIE 4.0 SSD 1.6TB
+set dev SharQ 9A4 PCIE4.0 1920GB
+goto 217a
+:217a0043
+set dev SharQ 9A4 PCIE4.0 3200GB
+goto 217a
+:217a0044
+set dev SharQ 9A4 PCIE4.0 3840GB
+goto 217a
+:217a0045
+set dev SharQ 9A4 PCIE4.0 6400GB
+goto 217a
+:217a0046
+set dev SharQ 9A4 PCIE4.07680GB
+goto 217a
+:217a0047
+set dev SharQ 9A4 PCIE4.0 12800GB
+goto 217a
+:217a0048
+set dev SharQ 9A4 PCIE4.0 15360GB
 goto 217a
 :217a0512
 set dev SHARQ 005 1600GB
@@ -58969,10 +59020,16 @@ goto 8086
 set dev Sky Lake-E CHA Registers
 goto 8086
 :80862240
-set dev Larrabee
+set dev Larrabee E0
 goto 8086
 :80862241
-set dev Larrabee
+set dev Larrabee E1
+goto 8086
+:80862242
+set dev Larrabee Ec
+goto 8086
+:80862243
+set dev Larrabee E3
 goto 8086
 :80862249
 set dev Knights Ferry coprocessor
