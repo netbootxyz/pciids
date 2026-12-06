@@ -4498,19 +4498,19 @@ goto 1002
 set dev Bishop [Xbox One S APU]
 goto 1002
 :10029920
-set dev Liverpool [Starsha]
+set dev Liverpool [PlayStation 4]
 goto 1002
 :10029921
 set dev Liverpool HDMI/DP Audio Controller
 goto 1002
 :10029922
-set dev Liverpool+ [Starsha]
+set dev Liverpool+ [PlayStation 4]
 goto 1002
 :10029923
-set dev Liverpool2 [Starsha2]
+set dev Liverpool2 [PlayStation 4 Slim]
 goto 1002
 :10029924
-set dev Gladius [Roma]
+set dev Gladius [PlayStation 4 Pro]
 goto 1002
 :10029925
 set dev Kingston/Clayton/Jupiter/Gladius/Montego HDMI Controller
@@ -13074,9 +13074,6 @@ goto 1093
 :1093764f
 set dev PXI-2523
 goto 1093
-:10937652
-set dev PXIe-4080
-goto 1093
 :10937654
 set dev PXI-2796
 goto 1093
@@ -13119,29 +13116,8 @@ goto 1093
 :109376a5
 set dev PXIe-6537B
 goto 1093
-:109376d8
-set dev PXIe-4081
-goto 1093
-:109376d9
-set dev PXIe-4082
-goto 1093
-:109377a8
-set dev PXIe-6375
-goto 1093
 :1093783e
 set dev PXI-8368
-goto 1093
-:10937882
-set dev PXIe-6376
-goto 1093
-:10937883
-set dev PXIe-6378
-goto 1093
-:1093799e
-set dev PXIe-6386
-goto 1093
-:1093799f
-set dev PXIe-6396
 goto 1093
 :10939020
 set dev PXI-2501
@@ -20773,7 +20749,7 @@ goto 10de
 set dev GR100 [Reserved Dev ID B]
 goto 10de
 :10de3041
-set dev GR100 [VR NVL72]
+set dev GR100 [VR NVL72 / NVL4]
 goto 10de
 :10de307e
 set dev GR100
@@ -21485,6 +21461,9 @@ set dev RTL8922DE-VS 802.11be PCIe Wireless Network Adapter
 goto 10ec
 :10ec895d
 set dev RTL8922DE-VV 802.11be PCIe Wireless Network Adapter
+goto 10ec
+:10ec9100
+set dev RTL9100 SATA Controller
 goto 10ec
 :10eca85a
 set dev RTL8852AE WiFi 6 802.11ax PCIe Adapter
@@ -45246,6 +45225,9 @@ goto 1af4
 :1af41069
 set dev Virtio 1.0 GPIO
 goto 1af4
+:1af4107f
+set dev Virtio wayland
+goto 1af4
 :1af41110
 set dev QEMU Inter-VM shared memory device
 goto 1af4
@@ -49966,7 +49948,7 @@ exit
 set dev Aurora NVMe SSD Controller
 goto 1ee1
 :1ee4
-set ven PETAIO INC
+set ven PetaIO INC
 exit
 :1ee41180
 set dev PETA8118 NVMe SSD Series
@@ -49976,6 +49958,9 @@ set dev PETA8118 NVMe E1S Series
 goto 1ee4
 :1ee41182
 set dev PETA8118 NVMe M2 Series
+goto 1ee4
+:1ee42180
+set dev PetaIO P8218 NVMe U2 Series
 goto 1ee4
 :1ee9
 set ven SUSE LLC
@@ -52119,6 +52104,12 @@ exit
 :2167
 set ven Belling Yoroo Tech Co.. Ltd.
 exit
+:216d
+set ven Activara Technology Pte. Ltd.
+exit
+:216d3231
+set dev MR50104 MacRitchie PCIe Gen5 Switch
+goto 216d
 :2178
 set ven Baovix Technology Co., Ltd
 exit
@@ -61825,70 +61816,76 @@ goto 8086
 set dev GeminiLake [UHD Graphics 600]
 goto 8086
 :8086318c
-set dev Celeron/Pentium Silver Processor Dynamic Platform and Thermal Framework Processor Participant
+set dev Pentium Silver/Celeron Processors DPTF
 goto 8086
 :8086318e
 set dev Celeron/Pentium Silver Processor NorthPeak
 goto 8086
 :80863190
-set dev Celeron/Pentium Silver Processor Gaussian Mixture Model
+set dev Pentium Silver/Celeron Processors GNA
 goto 8086
 :80863192
-set dev Gemini Lake P2SB
+set dev Pentium Silver/Celeron Processors P2SB
+goto 8086
+:80863194
+set dev Pentium Silver/Celeron Processors PMC
 goto 8086
 :80863196
-set dev Unknown P2SB serial controller
+set dev Pentium Silver/Celeron Processors Fast SPI
 goto 8086
 :80863197
-set dev Celeron/Pentium Silver Processor PCI-default ISA-bridge
+set dev Pentium Silver/Celeron Processors eSPI
 goto 8086
 :80863198
-set dev Celeron/Pentium Silver Processor High Definition Audio
+set dev Pentium Silver/Celeron Processors HD Audio
 goto 8086
 :8086319a
 set dev Celeron/Pentium Silver Processor Trusted Execution Engine Interface
 goto 8086
 :808631a2
-set dev Celeron/Pentium Silver Processor Integrated Sensor Solution
+set dev Pentium Silver/Celeron Processors ISH
 goto 8086
 :808631a8
-set dev Celeron/Pentium Silver Processor USB 3.0 xHCI Controller
+set dev Pentium Silver/Celeron Processors USB xHCI
+goto 8086
+:808631aa
+set dev Pentium Silver/Celeron Processors USB xDCI
 goto 8086
 :808631ac
-set dev Celeron/Pentium Silver Processor I2C 0
+set dev Pentium Silver/Celeron Processors I2C #0
 goto 8086
 :808631ae
-set dev Celeron/Pentium Silver Processor I2C 1
+set dev Pentium Silver/Celeron Processors I2C #1
 goto 8086
 :808631b0
-set dev Celeron/Pentium Silver Processor I2C 2
+set dev Pentium Silver/Celeron Processors I2C #2
 goto 8086
 :808631b2
-set dev Celeron/Pentium Silver Processor I2C 3
+set dev Pentium Silver/Celeron Processors I2C #3
 goto 8086
 :808631b4
-set dev Celeron/Pentium Silver Processor I2C 4
+set dev Pentium Silver/Celeron Processors I2C #4
 goto 8086
 :808631b6
-set dev Celeron/Pentium Silver Processor I2C 5
+set dev Pentium Silver/Celeron Processors I2C #5
 goto 8086
 :808631b8
-set dev Celeron/Pentium Silver Processor I2C 6
+set dev Pentium Silver/Celeron Processors I2C #6
 goto 8086
 :808631ba
-set dev Celeron/Pentium Silver Processor I2C 7
+set dev Pentium Silver/Celeron Processors I2C #7
 goto 8086
 :808631bc
-set dev Celeron/Pentium Silver Processor Serial IO UART Host Controller
+set dev Pentium Silver/Celeron Processors UART #0
 goto 8086
 :808631be
 set dev Celeron/Pentium Silver Processor Serial IO UART Host Controller
 goto 8086
 :808631c0
-set dev Celeron/Pentium Silver Processor Serial IO UART Host Controller
+set dev Pentium Silver/Celeron Processors UART #2
 goto 8086
 :808631c2
-set dev Celeron/Pentium Silver Processor Serial IO SPI Host Controller
+set dev Pentium Silver/Celeron Processors SPI #0
 goto 8086
 :808631c4
 set dev Celeron/Pentium Silver Processor Serial IO SPI Host Controller
@@ -61897,43 +61894,46 @@ goto 8086
 set dev Celeron/Pentium Silver Processor Serial IO SPI Host Controller
 goto 8086
 :808631cc
-set dev Celeron/Pentium Silver Processor SDA Standard Compliant SD Host Controller
+set dev Pentium Silver/Celeron Processors eMMC
 goto 8086
 :808631d4
-set dev Celeron/Pentium Silver Processor Gaussian Mixture Model
+set dev Pentium Silver/Celeron Processors SMBus
 goto 8086
 :808631d6
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631d7
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631d8
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631d9
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631da
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631db
-set dev Gemini Lake PCI Express Root Port
+set dev Pentium Silver/Celeron Processors PCIe Root Port
 goto 8086
 :808631dc
-set dev Gemini Lake PCH CNVi WiFi
+set dev Pentium Silver/Celeron Processors CNVi Wi-Fi/Bluetooth
 goto 8086
 :808631e3
-set dev Celeron/Pentium Silver Processor SATA Controller
+set dev Pentium Silver/Celeron Processors SATA
 goto 8086
 :808631e8
-set dev Celeron/Pentium Silver Processor LPC Controller
+set dev Pentium Silver/Celeron Processors LPC
+goto 8086
+:808631ec
+set dev Pentium Silver/Celeron Processors Shared SRAM
 goto 8086
 :808631ee
 set dev Celeron/Pentium Silver Processor Serial IO UART Host Controller
 goto 8086
 :808631f0
-set dev Gemini Lake Host Bridge
+set dev Pentium Silver/Celeron Processors Host Bridge/DRAM Controller
 goto 8086
 :80863200
 set dev GD31244 PCI-X SATA HBA
