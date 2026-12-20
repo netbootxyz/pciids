@@ -1503,6 +1503,9 @@ goto 1002
 :10021902
 set dev Krackan2 [Radeon 820M / 840M Graphics]
 goto 1002
+:1002190b
+set dev Medusa Point [Radeon 940M / 960M Graphics]
+goto 1002
 :10023150
 set dev RV380/M24 [Mobility Radeon X600]
 goto 1002
@@ -15073,7 +15076,7 @@ goto 10de
 set dev NV41M [GeForce Go 6800 Ultra]
 goto 10de
 :10de00cc
-set dev NV41GLM [Quadro FX Go1400]
+set dev NV42GLM [Quadro FX Go1400]
 goto 10de
 :10de00cd
 set dev NV42GL [Quadro FX 3450/4000 SDI]
@@ -45597,6 +45600,9 @@ goto 1b4b
 :1b4b2241
 set dev 88NR2241 Non-Volatile memory controller
 goto 1b4b
+:1b4b2501
+set dev BOSS-N2
+goto 1b4b
 :1b4b2b42
 set dev 88W8997 2.4/5 GHz Dual-Band 2x2 Wi-Fi® 5 (802.11ac) + Bluetooth® 5.3 Solution
 goto 1b4b
@@ -52005,6 +52011,12 @@ goto 2114
 :2116
 set ven ZyDAS Technology Corp.
 exit
+:2122
+set ven Resnics Technology
+exit
+:21221002
+set dev C3000 [Stargate-C3000 SmartNIC]
+goto 2122
 :2123
 set ven Shanghai Warpdrive Technology Co., Ltd
 exit
@@ -52168,28 +52180,28 @@ goto 2178
 set ven Huaxun Group Limited
 exit
 :217a0031
-set dev SQ9A4 M.2 SSD 480GB
+set dev SharQ 9A4 M.2 SSD 480GB
 goto 217a
 :217a0032
-set dev SQ9A4 M.2 SSD 960GB
+set dev SharQ 9A4 M.2 SSD 960GB
 goto 217a
 :217a0033
-set dev SQ9A4 M.2 SSD 1600GB
+set dev SharQ 9A4 M.2 SSD 1600GB
 goto 217a
 :217a0034
-set dev SQ9A4 M.2 SSD 1920GB
+set dev SharQ 9A4 M.2 SSD 1920GB
 goto 217a
 :217a0035
-set dev SQ9A4 M.2 SSD 3200GB
+set dev SharQ 9A4 M.2 SSD 3200GB
 goto 217a
 :217a0036
-set dev SQ9A4 M.2 SSD 3840GB
+set dev SharQ 9A4 M.2 SSD 3840GB
 goto 217a
 :217a0037
-set dev SQ9A4 M.2 SSD 6400GB
+set dev SharQ 9A4 M.2 SSD 6400GB
 goto 217a
 :217a0038
-set dev SQ9A4 M.2 SSD 7680GB
+set dev SharQ 9A4 M.2 SSD 7680GB
 goto 217a
 :217a0041
 set dev SharQ 9A4 PCIE4.0 1600GB
@@ -52207,7 +52219,7 @@ goto 217a
 set dev SharQ 9A4 PCIE4.0 6400GB
 goto 217a
 :217a0046
-set dev SharQ 9A4 PCIE4.07680GB
+set dev SharQ 9A4 PCIE4.0 7680GB
 goto 217a
 :217a0047
 set dev SharQ 9A4 PCIE4.0 12800GB
@@ -52216,28 +52228,28 @@ goto 217a
 set dev SharQ 9A4 PCIE4.0 15360GB
 goto 217a
 :217a0512
-set dev SHARQ 005 1600GB
+set dev SharQ 005 PCIE5.0 1600GB
 goto 217a
 :217a0513
-set dev SHARQ 005 1920GB
+set dev SharQ 005 PCIE5.0 1920GB
 goto 217a
 :217a0514
-set dev SQ005 U.2 SSD 3.2TB
+set dev SharQ 005 PCIE5.0 3200GB
 goto 217a
 :217a0515
-set dev SQ005 U.2 SSD 3.84TB
+set dev SharQ 005 PCIE5.0 3840GB
 goto 217a
 :217a0516
-set dev SQ005 U.2 SSD 6.4TB
+set dev SharQ 005 PCIE5.0 6400GB
 goto 217a
 :217a0517
-set dev SQ005 U.2 SSD 7.68TB
+set dev SharQ 005 PCIE5.0 7680GB
 goto 217a
 :217a0518
-set dev SQ005 U.2 SSD 12.8TB
+set dev SharQ 005 PCIE5.0 12800GB
 goto 217a
 :217a0519
-set dev SQ005 U.2 SSD 15.36TB
+set dev SharQ 005 PCIE5.0 15360GB
 goto 217a
 :21b4
 set ven Hunan Goke Microelectronics Co., Ltd
@@ -57712,7 +57724,7 @@ goto 8086
 set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Host Bridge/DRAM Registers
 goto 8086
 :80861901
-set dev 6th-10th Gen Core Processor PCIe Controller (x16)
+set dev 6th-10th Gen Core Processor PCIe Root Port
 goto 8086
 :80861902
 set dev Skylake-S GT1 [HD Graphics 510]
@@ -57724,7 +57736,7 @@ goto 8086
 set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Host Bridge/DRAM Registers
 goto 8086
 :80861905
-set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor PCIe Controller (x8)
+set dev Xeon E3-1200 v5/E3-1500 v5 / 6th/8th/9th Gen Core Processor PCIe Root Port
 goto 8086
 :80861906
 set dev Skylake-U GT1 [HD Graphics 510]
@@ -57733,7 +57745,7 @@ goto 8086
 set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Host Bridge/DRAM Registers
 goto 8086
 :80861909
-set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor PCIe Controller (x4)
+set dev Xeon E3-1200 v5/E3-1500 v5 / 6th/8th/9th Gen Core Processor PCIe Root Port
 goto 8086
 :8086190b
 set dev HD Graphics 510
@@ -57748,7 +57760,7 @@ goto 8086
 set dev Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Host Bridge/DRAM Registers
 goto 8086
 :80861911
-set dev Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model
+set dev Xeon E3-1200 v5/v6/E3-1500 v5 / 6th-9th Gen Core Processor GNA
 goto 8086
 :80861912
 set dev Skylake-S GT2 [HD Graphics 530]
@@ -63417,23 +63429,32 @@ goto 8086
 :80863cf6
 set dev Xeon E5/Core i7 System Address Decoder
 goto 8086
+:80863e0f
+set dev 8th/9th Gen Core Processor 2 Cores Host Bridge/DRAM Controller
+goto 8086
 :80863e10
-set dev 8th Gen Core 4-core Processor Host Bridge/DRAM Registers [Coffee Lake H]
+set dev 8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e18
-set dev 8th Gen Core 4-core Workstation Processor Host Bridge/DRAM Registers [Coffee Lake S]
+set dev 8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e1f
-set dev 8th Gen Core 4-core Desktop Processor Host Bridge/DRAM Registers [Coffee Lake S]
+set dev 8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e20
-set dev i9 Core / Xeon E 2200M Coffee Lake Host Bridge / DRAM Registers
+set dev 8th/9th Gen Core / Xeon E 2200M 8 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e30
-set dev 8th/9th Gen Core 8-core Desktop Processor Host Bridge/DRAM Registers [Coffee Lake S]
+set dev 8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller
+goto 8086
+:80863e31
+set dev 8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller
+goto 8086
+:80863e32
+set dev 8th/9th Gen Core Processor 8 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e33
-set dev 8th/9th Gen Core Processor Host Bridge/DRAM Registers [Coffee Lake]
+set dev 8th/9th Gen Core Processor 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863e34
 set dev Coffee Lake HOST and DRAM Controller
@@ -63499,19 +63520,22 @@ goto 8086
 set dev Coffee Lake-U GT2 [UHD Graphics 620]
 goto 8086
 :80863ec2
-set dev 8th Gen Core Processor Host Bridge/DRAM Registers
+set dev 8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863ec4
-set dev 8th/9th Gen Core Processor Host Bridge / DRAM Registers
+set dev 8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863ec6
-set dev 8th Gen Core Processor Host Bridge/DRAM Registers
+set dev 8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863eca
-set dev 8th Gen Core Processor Host Bridge/DRAM Registers
+set dev 8th/9th Gen Core Processor 6 Cores Host Bridge/DRAM Controller
+goto 8086
+:80863ecc
+set dev 8th Gen Core Processor 2 Cores Host Bridge/DRAM Controller
 goto 8086
 :80863ed0
-set dev 8th Gen Core Processor Host Bridge/DRAM Registers
+set dev 8th Gen Core Processor 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80864000
 set dev 5400 Chipset Memory Controller Hub
@@ -65029,139 +65053,160 @@ goto 8086
 set dev N-Series Processor Chipset On-Package eSPI
 goto 8086
 :808654a0
-set dev Alder Lake-N P2SB Bridge
+set dev N-Series Processor Chipset On-Package P2SB
 goto 8086
 :808654a1
-set dev Alder Lake-N Power Management Controller (PMC)
+set dev N-Series Processor Chipset On-Package PMC
 goto 8086
 :808654a3
-set dev Alder Lake-N SMBus
+set dev N-Series Processor Chipset On-Package SMBus
 goto 8086
 :808654a4
-set dev Alder Lake-N SPI (flash) Controller
+set dev N-Series Processor Chipset On-Package SPI (flash)
 goto 8086
 :808654a6
-set dev Alder Lake-N Intel Trace Hub
+set dev N-Series Processor Chipset On-Package Trace Hub
 goto 8086
 :808654a8
-set dev Alder Lake-N Serial IO UART Host Controller
+set dev N-Series Processor Chipset On-Package UART #0
 goto 8086
 :808654a9
-set dev Alder Lake-N UART Controller
+set dev N-Series Processor Chipset On-Package UART #1
 goto 8086
 :808654aa
-set dev Alder Lake-N Generic SPI (GSPI) Controller #0
+set dev N-Series Processor Chipset On-Package GSPI #0
 goto 8086
 :808654ab
-set dev Alder Lake-N Generic SPI (GSPI) Controller #1
+set dev N-Series Processor Chipset On-Package GSPI #1
 goto 8086
 :808654b0
-set dev Alder Lake-N PCI Express Root Port #9
+set dev N-Series Processor Chipset On-Package PCIe Root Port #9
 goto 8086
 :808654b1
-set dev Alder Lake-N PCI Express Root Port #10
+set dev N-Series Processor Chipset On-Package PCIe Root Port #10
 goto 8086
 :808654b2
-set dev Alder Lake-N PCI Express Root Port #11
+set dev N-Series Processor Chipset On-Package PCIe Root Port #11
 goto 8086
 :808654b3
-set dev Alder Lake-N PCI Express Root Port #12
+set dev N-Series Processor Chipset On-Package PCIe Root Port #12
 goto 8086
 :808654b8
-set dev Alder Lake-N PCI Express Root Port #1
+set dev N-Series Processor Chipset On-Package PCIe Root Port #1
 goto 8086
 :808654b9
-set dev Alder Lake-N PCI Express Root Port #2
+set dev N-Series Processor Chipset On-Package PCIe Root Port #2
 goto 8086
 :808654ba
-set dev Alder Lake-N PCI Express Root Port #3
+set dev N-Series Processor Chipset On-Package PCIe Root Port #3
 goto 8086
 :808654bb
-set dev Alder Lake-N PCI Express Root Port #4
+set dev N-Series Processor Chipset On-Package PCIe Root Port #4
 goto 8086
 :808654be
-set dev Alder Lake-N PCI Express Root Port #7
+set dev N-Series Processor Chipset On-Package PCIe Root Port #7
 goto 8086
 :808654c4
-set dev Alder Lake-N eMMC Controller
+set dev N-Series Processor Chipset On-Package eMMC
 goto 8086
 :808654c5
-set dev Alder Lake-N I2C Controller #4
+set dev N-Series Processor Chipset On-Package I2C #4
 goto 8086
 :808654c6
-set dev Alder Lake-N I2C Controller #5
+set dev N-Series Processor Chipset On-Package I2C #5
 goto 8086
 :808654c7
-set dev Alder Lake-N UART Controller #2
+set dev N-Series Processor Chipset On-Package UART #2
 goto 8086
 :808654c8
-set dev Alder Lake-N PCH High Definition Audio Controller
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654c9
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654ca
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654cb
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654cc
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654cd
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654ce
+set dev N-Series Processor Chipset On-Package HD Audio
+goto 8086
+:808654cf
+set dev N-Series Processor Chipset On-Package HD Audio
 goto 8086
 :808654d0
-set dev Alder Lake-N Touch Host Controller #0 (THC #0)
+set dev N-Series Processor Chipset On-Package THC #0
 goto 8086
 :808654d1
-set dev Alder Lake-N Touch Host Controller #1 (THC #1)
+set dev N-Series Processor Chipset On-Package THC #1
 goto 8086
 :808654d3
-set dev Alder Lake-N SATA AHCI Controller
+set dev N-Series Processor Chipset On-Package SATA (AHCI)
 goto 8086
 :808654da
-set dev Alder Lake-N UART Controller #3
+set dev N-Series Processor Chipset On-Package UART #3
 goto 8086
 :808654e0
-set dev Alder Lake-N PCH HECI Controller
+set dev N-Series Processor Chipset On-Package CSE HECI #1
 goto 8086
 :808654e1
-set dev Alder Lake-N PCH HECI Controller
+set dev N-Series Processor Chipset On-Package CSE HECI #2
 goto 8086
 :808654e4
-set dev Alder Lake-N PCH HECI Controller
+set dev N-Series Processor Chipset On-Package CSE HECI #3
 goto 8086
 :808654e5
-set dev Alder Lake-N PCH HECI Controller
+set dev N-Series Processor Chipset On-Package CSE HECI #4
 goto 8086
 :808654e8
-set dev Alder Lake-N PCH I2C Controller
+set dev N-Series Processor Chipset On-Package I2C #0
 goto 8086
 :808654e9
-set dev Alder Lake-N PCH I2C Controller
+set dev N-Series Processor Chipset On-Package I2C #1
 goto 8086
 :808654ea
-set dev Alder Lake-N PCH I2C Controller
+set dev N-Series Processor Chipset On-Package I2C #2
 goto 8086
 :808654eb
-set dev Alder Lake-N PCH I2C Controller
+set dev N-Series Processor Chipset On-Package I2C #3
 goto 8086
 :808654ed
-set dev Alder Lake-N PCH USB 3.2 Gen 2x1 (10 Gb/s) xHCI Host Controller
+set dev N-Series Processor Chipset On-Package USB (10 Gb/s) xHCI
 goto 8086
 :808654ee
-set dev Alder Lake-N USB 3.2 Gen 1x1 (5 Gb/s) Device Controller (xDCI)
+set dev N-Series Processor Chipset On-Package USB (5 Gb/s) xDCI
 goto 8086
 :808654ef
-set dev Alder Lake-N PCH Shared SRAM
+set dev N-Series Processor Chipset On-Package Shared SRAM
 goto 8086
 :808654f0
-set dev Alder Lake-N PCH CNVi WiFi
+set dev N-Series Processor Chipset On-Package CNVi Wi-Fi
 goto 8086
 :808654f1
-set dev Alder Lake-N PCH CNVi WiFi
+set dev N-Series Processor Chipset On-Package CNVi Wi-Fi
 goto 8086
 :808654f2
-set dev Alder Lake-N PCH CNVi WiFi
+set dev N-Series Processor Chipset On-Package CNVi Wi-Fi
 goto 8086
 :808654f3
-set dev Alder Lake-N PCH CNVi WiFi
+set dev N-Series Processor Chipset On-Package CNVi Wi-Fi
 goto 8086
 :808654fb
-set dev Alder Lake-N Generic SPI (GSPI) Controller #2
+set dev N-Series Processor Chipset On-Package GSPI #2
 goto 8086
 :808654fc
-set dev Alder Lake-N Integrated Sensor Hub
+set dev N-Series Processor Chipset On-Package ISH
 goto 8086
 :808654ff
-set dev Alder Lake-N UFS Controller
+set dev N-Series Processor Chipset On-Package UFS
 goto 8086
 :80865502
 set dev Ethernet Controller (2) I225-LMvP
@@ -65679,6 +65724,9 @@ goto 8086
 :80866750
 set dev CRI
 goto 8086
+:80866751
+set dev CRI
+goto 8086
 :80866e23
 set dev Nova Lake PCH-S SMbus Controller
 goto 8086
@@ -65783,6 +65831,9 @@ set dev Nova Lake PCH-S Serial IO SPI Controller #2
 goto 8086
 :80866e68
 set dev Nova Lake PCH-S CSME HECI #1
+goto 8086
+:80866e6b
+set dev Nova Lake PCH-S Keyboard and Text (KT) Redirection
 goto 8086
 :80866e6e
 set dev Nova Lake PCH-S USB 3.2 xHCI HC
@@ -67048,49 +67099,61 @@ goto 8086
 set dev Meteor Lake-H 6p+8e cores Host Bridge/DRAM Controller
 goto 8086
 :80867d03
-set dev Core Ultra 200H/200V Series Processors Dynamic Tuning Technology (DTT)
+set dev Core Ultra Processors (Series 200H/200V/PS) DTT
 goto 8086
 :80867d06
-set dev Core Ultra 200H Series Processors with 6 P-Cores 8 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200H) 6P+8E Host Bridge/DRAM Controller
 goto 8086
 :80867d0b
-set dev Core Ultra 200H/200V Series Processors VMD
+set dev Core Ultra Processors (Series 200H/200V/PS) VMD
 goto 8086
 :80867d0d
-set dev Core Ultra 200H/200V Series Processors Platform Monitoring Technology (PMT)
+set dev Core Ultra Processors (Series 200H/200V/PS) PMT
 goto 8086
 :80867d19
-set dev Core Ultra 200H/200V Series Processors IPU
+set dev Core Ultra Processors (Series 200H/200V/PS) IPU
 goto 8086
 :80867d1a
-set dev Core Ultra 200S/200S-Plus Series Processors with 8 P-Cores 16 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200S/200S-Plus) 8P+16E Host Bridge/DRAM Controller
 goto 8086
 :80867d1b
-set dev Core Ultra 200S Series Processors with 8 P-Cores 12 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200S) 8P+12E Host Bridge/DRAM Controller
 goto 8086
 :80867d1c
-set dev Core Ultra 200HX/HX-Plus Series Processors with 8 P-Cores 16 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200HX/HX-Plus) 8P+16E Host Bridge/DRAM Controller
 goto 8086
 :80867d1d
-set dev Core Ultra 200H/200V Series Processors NPU
+set dev Core Ultra Processors (Series 200H/200V/PS) NPU
+goto 8086
+:80867d21
+set dev Core Ultra Processors (Series PS) Host Bridge/DRAM Controller
+goto 8086
+:80867d22
+set dev Core Ultra Processors (Series PS) Host Bridge/DRAM Controller
+goto 8086
+:80867d23
+set dev Core Ultra Processors (Series PS) Host Bridge/DRAM Controller
+goto 8086
+:80867d24
+set dev Core Ultra Processors (Series PS) Host Bridge/DRAM Controller
 goto 8086
 :80867d29
-set dev Core Ultra 200S-Plus Series Processors with 6 P-Cores 12 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200S-Plus) 6P+12E Host Bridge/DRAM Controller
 goto 8086
 :80867d2a
-set dev Core Ultra 200S Series Processors with 6 P-Cores 8 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200S) 6P+8E Host Bridge/DRAM Controller
 goto 8086
 :80867d2d
-set dev Core Ultra 200HX/HX-Plus Series Processors with 8 P-Cores 12 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200HX/HX-Plus) 8P+12E Host Bridge/DRAM Controller
 goto 8086
 :80867d2f
-set dev Core Ultra 200HX Series Processors with 6 P-Cores 8 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200HX) 6P+8E Host Bridge/DRAM Controller
 goto 8086
 :80867d30
-set dev Core Ultra 200U Series Processors with 2 P-Cores 8 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200U) 2P+8E Host Bridge/DRAM Controller
 goto 8086
 :80867d35
-set dev Core Ultra 200S Series Processors with 6 P-Cores 4 E-Cores Host Bridge
+set dev Core Ultra Processors (Series 200S) 6P+4E Host Bridge/DRAM Controller
 goto 8086
 :80867d40
 set dev Meteor Lake-M [Intel Graphics]
@@ -67125,128 +67188,200 @@ goto 8086
 :80867e02
 set dev Meteor Lake-H eSPI Controller
 goto 8086
+:80867e03
+set dev Core Ultra Processors (Series PS) eSPI
+goto 8086
+:80867e20
+set dev Core Ultra Processors (Series PS) P2SB
+goto 8086
+:80867e21
+set dev Core Ultra Processors (Series PS) PMC
+goto 8086
 :80867e22
-set dev Meteor Lake-P SMBus Controller
+set dev Core Ultra Processors (Series PS) SMBus
 goto 8086
 :80867e23
-set dev Meteor Lake-P SPI Controller
+set dev Core Ultra Processors (Series PS) SPI (flash)
 goto 8086
 :80867e24
-set dev Meteor Lake-P Trace Hub
+set dev Core Ultra Processors (Series PS) Trace Hub
 goto 8086
 :80867e25
-set dev Meteor Lake-P Serial IO UART Controller #0
+set dev Core Ultra Processors (Series PS) UART #0
 goto 8086
 :80867e26
-set dev Meteor Lake-P Serial IO UART Controller #1
+set dev Core Ultra Processors (Series PS) UART #1
 goto 8086
 :80867e27
-set dev Meteor Lake-P Serial IO SPI Controller #0
+set dev Core Ultra Processors (Series PS) GSPI #0
 goto 8086
 :80867e28
 set dev Meteor Lake-P HD Audio Controller
 goto 8086
 :80867e30
-set dev Meteor Lake-P Serial IO SPI Controller #1
+set dev Core Ultra Processors (Series PS) GSPI #1
+goto 8086
+:80867e38
+set dev Core Ultra Processors (Series PS) PCIe Root Port #1
+goto 8086
+:80867e39
+set dev Core Ultra Processors (Series PS) PCIe Root Port #2
+goto 8086
+:80867e3a
+set dev Core Ultra Processors (Series PS) PCIe Root Port #3
+goto 8086
+:80867e3b
+set dev Core Ultra Processors (Series PS) PCIe Root Port #4
+goto 8086
+:80867e3c
+set dev Core Ultra Processors (Series PS) PCIe Root Port #5
+goto 8086
+:80867e3d
+set dev Core Ultra Processors (Series PS) PCIe Root Port #6
+goto 8086
+:80867e3e
+set dev Core Ultra Processors (Series PS) PCIe Root Port #7
 goto 8086
 :80867e3f
-set dev Meteor Lake-H/U PCIe Root Port #8
+set dev Core Ultra Processors (Series PS) PCIe Root Port #8
 goto 8086
 :80867e40
 set dev Meteor Lake PCH CNVi WiFi
 goto 8086
 :80867e45
-set dev Meteor Lake-P Integrated Sensor Hub
+set dev Core Ultra Processors (Series PS) ISH
 goto 8086
 :80867e46
-set dev Meteor Lake-P Serial IO SPI Controller #2
+set dev Core Ultra Processors (Series PS) GSPI #2
+goto 8086
+:80867e48
+set dev Core Ultra Processors (Series PS) THC #0 ID1
+goto 8086
+:80867e49
+set dev Core Ultra Processors (Series PS) THC #0 ID2
+goto 8086
+:80867e4a
+set dev Core Ultra Processors (Series PS) THC #1 ID1
+goto 8086
+:80867e4b
+set dev Core Ultra Processors (Series PS) THC #1 ID2
 goto 8086
 :80867e4c
-set dev Meteor Lake-P Gaussian & Neural-Network Accelerator
+set dev Core Ultra Processors (Series PS) GNA
 goto 8086
 :80867e4d
-set dev Meteor Lake-H/U PCIe Root Port #9
+set dev Core Ultra Processors (Series PS) PCIe Root Port #9
 goto 8086
 :80867e50
-set dev Meteor Lake-P Serial IO I2C Controller #4
+set dev Core Ultra Processors (Series PS) I2C #4
 goto 8086
 :80867e51
-set dev Meteor Lake-P Serial IO I2C Controller #5
+set dev Core Ultra Processors (Series PS) I2C #5
 goto 8086
 :80867e52
-set dev Meteor Lake-P Serial IO UART Controller #2
+set dev Core Ultra Processors (Series PS) UART #2
+goto 8086
+:80867e58
+set dev Core Ultra Processors (Series PS) CSME HECI #1
+goto 8086
+:80867e59
+set dev Core Ultra Processors (Series PS) CSME HECI #2
+goto 8086
+:80867e5a
+set dev Core Ultra Processors (Series PS) CSME HECI #3
+goto 8086
+:80867e63
+set dev Core Ultra Processors (Series PS) SATA (AHCI)
+goto 8086
+:80867e67
+set dev Core Ultra Processors (Series PS) SATA (RAID 0/1/5/10) Premium
 goto 8086
 :80867e70
-set dev Meteor Lake-P CSME HECI #1
+set dev Core Ultra Processors (Series PS) CSME HECI #1
+goto 8086
+:80867e71
+set dev Core Ultra Processors (Series PS) CSME HECI #2
+goto 8086
+:80867e72
+set dev Core Ultra Processors (Series PS) CSME IDE-R
 goto 8086
 :80867e73
-set dev Meteor Lake-P Keyboard and Text (KT) Redirection
+set dev Core Ultra Processors (Series PS) CSME KT-R
+goto 8086
+:80867e74
+set dev Core Ultra Processors (Series PS) CSME HECI #3
+goto 8086
+:80867e75
+set dev Core Ultra Processors (Series PS) CSME HECI #4
 goto 8086
 :80867e78
-set dev Meteor Lake-P Serial IO I2C Controller #0
+set dev Core Ultra Processors (Series PS) I2C #0
 goto 8086
 :80867e79
-set dev Meteor Lake-P Serial IO I2C Controller #1
+set dev Core Ultra Processors (Series PS) I2C #1
 goto 8086
 :80867e7a
-set dev Meteor Lake-P Serial IO I2C Controller #2
+set dev Core Ultra Processors (Series PS) I2C #2
 goto 8086
 :80867e7b
-set dev Meteor Lake-P Serial IO I2C Controller #3
+set dev Core Ultra Processors (Series PS) I2C #3
+goto 8086
+:80867e7c
+set dev Core Ultra Processors (Series PS) I3C
 goto 8086
 :80867e7d
-set dev Meteor Lake-P USB 3.2 Gen 2x1 xHCI Host Controller
+set dev Core Ultra Processors (Series PS) USB xHCI
 goto 8086
 :80867e7e
-set dev Meteor Lake-P USB Device Controller
+set dev Core Ultra Processors (Series PS) USB xDCI
 goto 8086
 :80867e7f
-set dev Meteor Lake-H/U Shared SRAM
+set dev Core Ultra Processors (Series PS) Shared SRAM
 goto 8086
 :80867ec0
-set dev Core Ultra 200 Series Processors USB xHCI
+set dev Core Ultra Processors (Series 200/PS) USB xHCI
 goto 8086
 :80867ec1
-set dev Core Ultra 200 Series Processors USB xDCI
+set dev Core Ultra Processors (Series 200/PS) USB xDCI
 goto 8086
 :80867ec2
-set dev Core Ultra 200 Series Processors Thunderbolt DMA0
+set dev Core Ultra Processors (Series 200/PS) Thunderbolt DMA0
 goto 8086
 :80867ec3
-set dev Core Ultra 200 Series Processors Thunderbolt DMA1
+set dev Core Ultra Processors (Series 200/PS) Thunderbolt DMA1
 goto 8086
 :80867ec4
-set dev Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #16
+set dev Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #16
 goto 8086
 :80867ec5
-set dev Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #17
+set dev Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #17
 goto 8086
 :80867ec6
-set dev Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #18
+set dev Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #18
 goto 8086
 :80867ec7
-set dev Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #19
+set dev Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #19
 goto 8086
 :80867ec8
-set dev Core Ultra 200 Series Processors P2SB (IOE)
+set dev Core Ultra Processors (Series 200/PS) P2SB
 goto 8086
 :80867ec9
-set dev Core Ultra 200H/200V Series Processors IEH (IOE)
+set dev Core Ultra Processors (Series 200H/200V/PS) IEH
 goto 8086
 :80867eca
-set dev Core Ultra 200 Series Processors PCIe Root Port #10
+set dev Core Ultra Processors (Series 200/PS) PCIe Root Port #10
 goto 8086
 :80867ecb
-set dev Core Ultra 200H/200V Series Processors PCIe Root Port #11 (PXPE)
+set dev Core Ultra Processors (Series 200H/200V/PS) PCIe Root Port #11
 goto 8086
 :80867ecc
-set dev Core Ultra 200 Series Processors PCIe Root Port #12
+set dev Core Ultra Processors (Series 200/PS) PCIe Root Port #12
 goto 8086
 :80867ece
-set dev Core Ultra 200 Series Processors PMC (IOE)
+set dev Core Ultra Processors (Series 200/PS) PMC
 goto 8086
 :80867ecf
-set dev Core Ultra 200 Series Processors Shared SRAM (IOE)
+set dev Core Ultra Processors (Series 200/PS) Shared SRAM
 goto 8086
 :80867f03
 set dev Q870 Chipset eSPI Controller
@@ -67665,41 +67800,56 @@ goto 8086
 :80868819
 set dev Platform Controller Hub EG20T IEEE 1588 Hardware Assist
 goto 8086
+:80868a00
+set dev 10th Gen Core Processor Y 2 Cores Host Bridge/DRAM Controller
+goto 8086
+:80868a02
+set dev 10th Gen Core Processor U 2 Cores Host Bridge/DRAM Controller
+goto 8086
 :80868a03
 set dev Processor Power and Thermal Controller
 goto 8086
 :80868a0d
-set dev Ice Lake Thunderbolt 3 NHI #1
+set dev 10th Gen Core Processor Thunderbolt DMA #0
+goto 8086
+:80868a10
+set dev 10th Gen Core Processor Y 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80868a11
-set dev GNA Scoring Accelerator Module
+set dev 10th Gen Core Processor GNA
 goto 8086
 :80868a12
-set dev Ice Lake-LP Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor U 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80868a13
-set dev Ice Lake Thunderbolt 3 USB Controller
+set dev 10th Gen Core Processor USB xHCI
 goto 8086
 :80868a14
 set dev Ice Lake Processor Host Bridge/DRAM Registers
 goto 8086
+:80868a15
+set dev 10th Gen Core Processor USB xDCI
+goto 8086
 :80868a17
-set dev Ice Lake Thunderbolt 3 NHI #0
+set dev 10th Gen Core Processor Thunderbolt DMA #1
 goto 8086
 :80868a19
-set dev Image Signal Processor
+set dev 10th Gen Core Processor IPU
 goto 8086
 :80868a1d
-set dev Ice Lake Thunderbolt 3 PCI Express Root Port #0
+set dev 10th Gen Core Processor Thunderbolt PCIe Root Port #0
 goto 8086
 :80868a1f
-set dev Ice Lake Thunderbolt 3 PCI Express Root Port #1
+set dev 10th Gen Core Processor Thunderbolt PCIe Root Port #1
 goto 8086
 :80868a21
-set dev Ice Lake Thunderbolt 3 PCI Express Root Port #2
+set dev 10th Gen Core Processor Thunderbolt PCIe Root Port #2
 goto 8086
 :80868a23
-set dev Ice Lake Thunderbolt 3 PCI Express Root Port #3
+set dev 10th Gen Core Processor Thunderbolt PCIe Root Port #3
+goto 8086
+:80868a29
+set dev 10th Gen Core Processor ITH
 goto 8086
 :80868a51
 set dev Iris Plus Graphics G7 (Ice Lake)
@@ -68395,34 +68545,40 @@ goto 8086
 set dev Comet Lake-U GT2 [UHD Graphics 620]
 goto 8086
 :80869b33
-set dev Comet Lake-S 6c Host Bridge/DRAM Controller
+set dev 10th Gen Core Processor S 10 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b41
 set dev CometLake-U GT2 [UHD Graphics]
 goto 8086
 :80869b43
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor S 8 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b44
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor H 8 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b51
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor v1 U 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b53
-set dev Comet Lake-S 6c Host Bridge/DRAM Controller
+set dev 10th Gen Core Processor S 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b54
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor H 6 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b61
-set dev Comet Lake-U v1 4c Host Bridge/DRAM Controller
+set dev 10th Gen Core Processor v1 U 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b63
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor S 4 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869b64
-set dev 10th Gen Core Processor Host Bridge/DRAM Registers
+set dev 10th Gen Core Processor H 4 Cores Host Bridge/DRAM Controller
+goto 8086
+:80869b71
+set dev 10th Gen Core Processor v1 U 4 Cores Host Bridge/DRAM Controller
+goto 8086
+:80869b73
+set dev 10th Gen Core Processor S 2 Cores Host Bridge/DRAM Controller
 goto 8086
 :80869ba4
 set dev Comet Lake-H GT1 [UHD Graphics 610]
@@ -68995,151 +69151,151 @@ goto 8086
 set dev Atom Processor D4xx/D5xx/N4xx/N5xx CHAPS counter
 goto 8086
 :8086a082
-set dev 500 Series Chipset Family On-Package eSPI Controller
+set dev 500 Series Chipset On-Package eSPI
 goto 8086
 :8086a0a0
-set dev 500 Series Chipset Family On-Package Primary-to-Sideband Bridge (P2SB)
+set dev 500 Series Chipset On-Package P2SB
 goto 8086
 :8086a0a1
-set dev 500 Series Chipset Family On-Package Power Management Controller (PMC)
+set dev 500 Series Chipset On-Package PMC
 goto 8086
 :8086a0a3
-set dev 500 Series Chipset Family On-Package System Management Bus (SMBus)
+set dev 500 Series Chipset On-Package SMBus
 goto 8086
 :8086a0a4
-set dev 500 Series Chipset Family On-Package SPI (flash) Controller
+set dev 500 Series Chipset On-Package SPI (flash) Controller
 goto 8086
 :8086a0a6
-set dev 500 Series Chipset Family On-Package Trace Hub
+set dev 500 Series Chipset On-Package Trace Hub
 goto 8086
 :8086a0a8
-set dev 500 Series Chipset Family On-Package UART Controller #0
+set dev 500 Series Chipset On-Package UART #0
 goto 8086
 :8086a0a9
-set dev 500 Series Chipset Family On-Package UART Controller #1
+set dev 500 Series Chipset On-Package UART #1
 goto 8086
 :8086a0aa
-set dev 500 Series Chipset Family On-Package Generic SPI (GSPI) #0
+set dev 500 Series Chipset On-Package GSPI #0
 goto 8086
 :8086a0ab
-set dev 500 Series Chipset Family On-Package Generic SPI (GSPI) #1
+set dev 500 Series Chipset On-Package GSPI #1
 goto 8086
 :8086a0b0
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #9
+set dev 500 Series Chipset On-Package PCIe Root Port #9
 goto 8086
 :8086a0b1
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #10
+set dev 500 Series Chipset On-Package PCIe Root Port #10
 goto 8086
 :8086a0b2
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #11
+set dev 500 Series Chipset On-Package PCIe Root Port #11
 goto 8086
 :8086a0b3
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #12
+set dev 500 Series Chipset On-Package PCIe Root Port #12
 goto 8086
 :8086a0b8
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #1
+set dev 500 Series Chipset On-Package PCIe Root Port #1
 goto 8086
 :8086a0b9
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #2
+set dev 500 Series Chipset On-Package PCIe Root Port #2
 goto 8086
 :8086a0ba
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #3
+set dev 500 Series Chipset On-Package PCIe Root Port #3
 goto 8086
 :8086a0bb
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #4
+set dev 500 Series Chipset On-Package PCIe Root Port #4
 goto 8086
 :8086a0bc
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #5
+set dev 500 Series Chipset On-Package PCIe Root Port #5
 goto 8086
 :8086a0bd
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #6
+set dev 500 Series Chipset On-Package PCIe Root Port #6
 goto 8086
 :8086a0be
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #7
+set dev 500 Series Chipset On-Package PCIe Root Port #7
 goto 8086
 :8086a0bf
-set dev 500 Series Chipset Family On-Package PCI Express Root Port #8
+set dev 500 Series Chipset On-Package PCIe Root Port #8
 goto 8086
 :8086a0c5
-set dev 500 Series Chipset Family On-Package I2C Controller #4
+set dev 500 Series Chipset On-Package I2C #4
 goto 8086
 :8086a0c6
-set dev 500 Series Chipset Family On-Package I2C Controller #5
+set dev 500 Series Chipset On-Package I2C #5
 goto 8086
 :8086a0c7
-set dev 500 Series Chipset Family On-Package UART Controller #2
+set dev 500 Series Chipset On-Package UART #2
 goto 8086
 :8086a0c8
-set dev 500 Series Chipset Family On-Package High Definition Audio (HD Audio)
+set dev 500 Series Chipset On-Package HD Audio
 goto 8086
 :8086a0d0
-set dev 500 Series Chipset Family On-Package Touch Host Controller #0
+set dev 500 Series Chipset On-Package THC #0
 goto 8086
 :8086a0d1
-set dev 500 Series Chipset Family On-Package Touch Host Controller #1
+set dev 500 Series Chipset On-Package THC #1
 goto 8086
 :8086a0d3
-set dev 500 Series Chipset Family On-Package SATA Controller (AHCI)
+set dev 500 Series Chipset On-Package SATA (AHCI)
 goto 8086
 :8086a0d5
-set dev 500 Series Chipset Family On-Package SATA Controller (RAID 0/1/5/10) no premium
+set dev 500 Series Chipset On-Package SATA (RAID 0/1/5/10) no premium
 goto 8086
 :8086a0d7
-set dev 500 Series Chipset Family On-Package SATA Controller (RAID 0/1/5/10) premium
+set dev 500 Series Chipset On-Package SATA (RAID 0/1/5/10) premium
 goto 8086
 :8086a0da
-set dev 500 Series Chipset Family On-Package UART Controller #3
+set dev 500 Series Chipset On-Package UART #3
 goto 8086
 :8086a0e0
-set dev 500 Series Chipset Family On-Package CSME HECI #1
+set dev 500 Series Chipset On-Package CSME HECI #1
 goto 8086
 :8086a0e1
-set dev 500 Series Chipset Family On-Package CSME HECI #2
+set dev 500 Series Chipset On-Package CSME HECI #2
 goto 8086
 :8086a0e2
-set dev 500 Series Chipset Family On-Package CSME IDE Redirection (IDE-R)
+set dev 500 Series Chipset On-Package CSME IDE-R
 goto 8086
 :8086a0e3
-set dev 500 Series Chipset Family On-Package CSME Keyboard and Text (KT) Redirection
+set dev 500 Series Chipset On-Package CSME KT-R
 goto 8086
 :8086a0e4
-set dev 500 Series Chipset Family On-Package CSME HECI #3
+set dev 500 Series Chipset On-Package CSME HECI #3
 goto 8086
 :8086a0e5
-set dev 500 Series Chipset Family On-Package CSME HECI #4
+set dev 500 Series Chipset On-Package CSME HECI #4
 goto 8086
 :8086a0e8
-set dev 500 Series Chipset Family On-Package I2C Controller #0
+set dev 500 Series Chipset On-Package I2C #0
 goto 8086
 :8086a0e9
-set dev 500 Series Chipset Family On-Package I2C Controller #1
+set dev 500 Series Chipset On-Package I2C #1
 goto 8086
 :8086a0ea
-set dev 500 Series Chipset Family On-Package I2C Controller #2
+set dev 500 Series Chipset On-Package I2C #2
 goto 8086
 :8086a0eb
-set dev 500 Series Chipset Family On-Package I2C Controller #3
+set dev 500 Series Chipset On-Package I2C #3
 goto 8086
 :8086a0ed
-set dev 500 Series Chipset Family On-Package USB 3.2 Gen 2x1 (10 Gbs) xHCI Host Controller
+set dev 500 Series Chipset On-Package USB (10 Gbs) xHCI
 goto 8086
 :8086a0ee
-set dev 500 Series Chipset Family On-Package USB 3.2 Gen 1x1 (5 Gbs) Device Controller (xDCI)
+set dev 500 Series Chipset On-Package USB (5 Gbs) xDCI
 goto 8086
 :8086a0ef
-set dev 500 Series Chipset Family On-Package Shared SRAM
+set dev 500 Series Chipset On-Package Shared SRAM
 goto 8086
 :8086a0f0
 set dev Wi-Fi 6 AX201
 goto 8086
 :8086a0fb
-set dev 500 Series Chipset Family On-Package Generic SPI (GSPI) #2
+set dev 500 Series Chipset On-Package GSPI #2
 goto 8086
 :8086a0fc
-set dev 500 Series Chipset Family On-Package Integrated Sensor Hub
+set dev 500 Series Chipset On-Package ISH
 goto 8086
 :8086a0fd
-set dev 500 Series Chipset Family On-Package Generic SPI (GSPI) #3
+set dev 500 Series Chipset On-Package GSPI #3
 goto 8086
 :8086a102
 set dev Q170/Q150/B150/H170/H110/Z170/CM236 Chipset SATA Controller [AHCI Mode]
@@ -70288,28 +70444,67 @@ goto 8086
 set dev 6400/6402 Advanced Memory Buffer (AMB)
 goto 8086
 :8086a700
-set dev Raptor Lake-S Host Bridge/DRAM Controller
+set dev 13th/14th Gen Core Processor 8P+16E Host Bridge/DRAM Controller
+goto 8086
+:8086a702
+set dev 13th/14th Gen Core Processor 8P+16E Host Bridge/DRAM Controller
 goto 8086
 :8086a703
-set dev Raptor Lake-S Host Bridge/DRAM Controller
+set dev 13th Gen Core Processor 8P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a704
+set dev 13th/14th Gen Core Processor 6P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a705
+set dev 13th/14th Gen Core Processor 6P+4E Host Bridge/DRAM Controller
 goto 8086
 :8086a706
-set dev Raptor Lake-P 6p+8e cores Host Bridge/DRAM Controller
+set dev 13th Gen Core Processor/Core Processor (Series 2) 6P+8E Host Bridge/DRAM Controller
 goto 8086
 :8086a707
-set dev Raptor Lake-P/U 4p+8e cores Host Bridge/DRAM Controller
+set dev 13th Gen Core Processor/Core Processor (Series 2) 4P+8E Host Bridge/DRAM Controller
 goto 8086
 :8086a708
-set dev Raptor Lake-P/U 2p+8e cores Host Bridge/DRAM Controller
+set dev 13th Gen Core Processor/Core Processor (Series 1/2) 2P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a709
+set dev 13th Gen Core Processor 6P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a70a
+set dev 13th Gen Core Processor 4P+8E Host Bridge/DRAM Controller
 goto 8086
 :8086a70d
-set dev Raptor Lake PCI Express 5.0 Graphics Port (PEG010)
+set dev 13th/14th Gen Core Processor PCIe Root Port
+goto 8086
+:8086a711
+set dev Xeon E2400/6300 Processor 8P+0E Host Bridge/DRAM Controller
+goto 8086
+:8086a712
+set dev Xeon E2400/6300 Processor 6P+0E Host Bridge/DRAM Controller
+goto 8086
+:8086a713
+set dev Xeon E2400/6300 Processor 4P+0E Host Bridge/DRAM Controller
+goto 8086
+:8086a715
+set dev 13th Gen Core Processor/Core Processor (Series 2) 6P+4E Host Bridge/DRAM Controller
+goto 8086
+:8086a716
+set dev 13th Gen Core Processor/Core Processor (Series 2) 4P+4E Host Bridge/DRAM Controller
+goto 8086
+:8086a719
+set dev 13th/14th Gen Core Processor 6P+4E Host Bridge/DRAM Controller
+goto 8086
+:8086a71b
+set dev 13th Gen Core Processor/Core Processor (Series 1/2) 2P+4E Host Bridge/DRAM Controller
+goto 8086
+:8086a71c
+set dev 13th Gen Core Processor 1P+4E Host Bridge/DRAM Controller
 goto 8086
 :8086a71d
-set dev Raptor Lake Dynamic Platform and Thermal Framework Processor Participant
+set dev 13th/14th Gen Core Processor DTT
 goto 8086
 :8086a71e
-set dev Raptor Lake-P Thunderbolt 4 USB Controller
+set dev 13th/14th Gen Core Processor USB xHCI
 goto 8086
 :8086a71f
 set dev Raptor Lake-P Thunderbolt 4 PCI Express Root Port #1
@@ -70320,35 +70515,50 @@ goto 8086
 :8086a721
 set dev Raptor Lake-P [UHD Graphics]
 goto 8086
+:8086a728
+set dev 13th/14th Gen Core Processor 8P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a729
+set dev 13th/14th Gen Core Processor 8P+12E Host Bridge/DRAM Controller
+goto 8086
+:8086a72a
+set dev 13th/14th Gen Core Processor 6P+8E Host Bridge/DRAM Controller
+goto 8086
+:8086a72d
+set dev 13th/14th Gen Core Processor PCIe Root Port
+goto 8086
 :8086a72f
 set dev Raptor Lake-P Thunderbolt 4 PCI Express Root Port #2
 goto 8086
 :8086a73e
-set dev Raptor Lake-P Thunderbolt 4 NHI #0
+set dev 13th/14th Gen Core Processor Thunderbolt DMA0
 goto 8086
 :8086a740
-set dev Raptor Lake-S 8+12 - Host Bridge/DRAM Controller
+set dev 14th Gen Core Processor 8P+12E Host Bridge/DRAM Controller
 goto 8086
 :8086a74d
-set dev Raptor Lake PCI Express 4.0 Graphics Port
+set dev 13th/14th Gen Core Processor PCIe Root Port
 goto 8086
 :8086a74f
-set dev GNA Scoring Accelerator module
+set dev 13th/14th Gen Core Processor GNA
 goto 8086
 :8086a75d
 set dev Raptor Lake IPU
 goto 8086
 :8086a76d
-set dev Raptor Lake-P Thunderbolt 4 NHI #1
+set dev 13th/14th Gen Core Processor Thunderbolt DMA1
 goto 8086
 :8086a76e
 set dev Raptor Lake-P Thunderbolt 4 PCI Express Root Port #0
 goto 8086
+:8086a76f
+set dev 13th/14th Gen Core Processor Trace Hub
+goto 8086
 :8086a77d
-set dev Raptor Lake Crashlog and Telemetry
+set dev 13th/14th Gen Core Processor Crash Log and Telemetry
 goto 8086
 :8086a77f
-set dev RST Volume Management Device Controller
+set dev 13th/14th Gen Core Processor VMD
 goto 8086
 :8086a780
 set dev Raptor Lake-S GT1 [UHD Graphics 770]
@@ -70624,25 +70834,28 @@ goto 8086
 set dev Core Ultra 200 Series Processors Shared SRAM (SOC-S)
 goto 8086
 :8086b000
-set dev Core Ultra Processors (Series 3) PTL-404
+set dev Core Ultra Processors (Series 3) 404 Host Bridge/DRAM Controller
 goto 8086
 :8086b001
-set dev Core Ultra Processors (Series 3) PTL-H12Xe
+set dev Core Ultra Processors (Series 3) 12Xe Host Bridge/DRAM Controller
 goto 8086
 :8086b002
-set dev Core Ultra Processors (Series 3) PTL-H484
+set dev Core Ultra Processors (Series 3) H484 Host Bridge/DRAM Controller
 goto 8086
 :8086b003
-set dev Core Ultra Processors (Series 3) PTL-204
+set dev Core Ultra Processors (Series 3) 204 Host Bridge/DRAM Controller
 goto 8086
 :8086b004
-set dev Core Ultra Processors (Series 3) PTL-H444
+set dev Core Ultra Processors (Series 3) H444 Host Bridge/DRAM Controller
 goto 8086
 :8086b005
-set dev Core Ultra Processors (Series 3) PTL-H444
+set dev Core Ultra Processors (Series 3) H444 Host Bridge/DRAM Controller
 goto 8086
 :8086b01d
 set dev Core Ultra Processors (Series 3) DTT
+goto 8086
+:8086b022
+set dev Arc G3 Processor H284 Host Bridge/DRAM Controller
 goto 8086
 :8086b02d
 set dev Core Ultra Processors (Series 3) IAA
@@ -70950,6 +71163,9 @@ goto 8086
 :8086d37f
 set dev Core Ultra Processors (Series 4) Standalone xDCI Controller
 goto 8086
+:8086d401
+set dev Core Ultra Processors (Series 4) Direct eSPI Controller
+goto 8086
 :8086d423
 set dev Core Ultra Processors (Series 4) SPI (flash) Controller
 goto 8086
@@ -70968,8 +71184,26 @@ goto 8086
 :8086d460
 set dev Nova Lake-S Thunderbolt 5 PCI Express Root Port #2
 goto 8086
+:8086d461
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #1
+goto 8086
 :8086d462
 set dev Core Ultra Processors (Series 4) PSE HECI #1
+goto 8086
+:8086d465
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #2
+goto 8086
+:8086d467
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #3
+goto 8086
+:8086d468
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #4
+goto 8086
+:8086d469
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #5
+goto 8086
+:8086d46a
+set dev Core Ultra Processors (Series 4) PCI Express Root Port #6
 goto 8086
 :8086d470
 set dev Core Ultra Processors (Series 4) ESE++ HECI #1
@@ -71143,10 +71377,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) GSPI #1
 goto 8086
 :8086e331
-set dev Core Ultra Processors (Series 3) Type-C Subsystem xHCI
+set dev Core Ultra Processors (Series 3) USB-C xHCI
 goto 8086
 :8086e332
-set dev Core Ultra Processors (Series 3) Type-C Subsystem xDCI
+set dev Core Ultra Processors (Series 3) USB-C xDCI
 goto 8086
 :8086e333
 set dev Core Ultra Processors (Series 3) Thunderbolt DMA0
@@ -71155,7 +71389,7 @@ goto 8086
 set dev Core Ultra Processors (Series 3) Thunderbolt DMA1
 goto 8086
 :8086e337
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #24
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #24
 goto 8086
 :8086e338
 set dev Core Ultra Processors (Series 3) PCIe Root Port #1
@@ -71221,10 +71455,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) IEH #1
 goto 8086
 :8086e34e
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #21
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #21
 goto 8086
 :8086e34f
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #22
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #22
 goto 8086
 :8086e350
 set dev Core Ultra Processors (Series 3) I2C #4
@@ -71248,7 +71482,7 @@ goto 8086
 set dev Core Ultra Processors (Series 3) CSME HECI #3
 goto 8086
 :8086e360
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #23
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #23
 goto 8086
 :8086e361
 set dev Core Ultra Processors (Series 3) PCIe Root Port #9
@@ -71296,10 +71530,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) CSME HECI #2 (CSE)
 goto 8086
 :8086e372
-set dev Core Ultra Processors (Series 3) CSME IDE Redirection (IDE-R)
+set dev Core Ultra Processors (Series 3) CSME IDE-R
 goto 8086
 :8086e373
-set dev Core Ultra Processors (Series 3) CSME Keyboard and Text (KT) Redirection
+set dev Core Ultra Processors (Series 3) CSME KT-R
 goto 8086
 :8086e374
 set dev Core Ultra Processors (Series 3) CSME HECI #3 (CSE)
@@ -71326,10 +71560,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) I3C #1
 goto 8086
 :8086e37d
-set dev Core Ultra Processors (Series 3) Standalone xHCI Controller
+set dev Core Ultra Processors (Series 3) USB xHCI
 goto 8086
 :8086e37e
-set dev Core Ultra Processors (Series 3) Standalone USB Device Controller
+set dev Core Ultra Processors (Series 3) USB xDCI
 goto 8086
 :8086e37f
 set dev Core Ultra Processors (Series 3) Shared SRAM
@@ -71395,10 +71629,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) GSPI #1
 goto 8086
 :8086e431
-set dev Core Ultra Processors (Series 3) Type-C Subsystem xHCI
+set dev Core Ultra Processors (Series 3) USB-C xHCI
 goto 8086
 :8086e432
-set dev Core Ultra Processors (Series 3) Type-C Subsystem xDCI
+set dev Core Ultra Processors (Series 3) USB-C xDCI
 goto 8086
 :8086e433
 set dev Core Ultra Processors (Series 3) Thunderbolt DMA0
@@ -71407,7 +71641,7 @@ goto 8086
 set dev Core Ultra Processors (Series 3) Thunderbolt DMA1
 goto 8086
 :8086e437
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #24
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #24
 goto 8086
 :8086e438
 set dev Core Ultra Processors (Series 3) PCIe Root Port #1
@@ -71473,10 +71707,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) IEH #1
 goto 8086
 :8086e44e
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #21
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #21
 goto 8086
 :8086e44f
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #22
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #22
 goto 8086
 :8086e450
 set dev Core Ultra Processors (Series 3) I2C #4
@@ -71500,7 +71734,7 @@ goto 8086
 set dev Core Ultra Processors (Series 3) CSME HECI #3
 goto 8086
 :8086e460
-set dev Core Ultra Processors (Series 3) USB Type-C Subsystem PCIe Root Port #23
+set dev Core Ultra Processors (Series 3) USB-C PCIe Root Port #23
 goto 8086
 :8086e461
 set dev Core Ultra Processors (Series 3) PCIe Root Port #9
@@ -71524,10 +71758,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) CSME HECI #2 (CSE)
 goto 8086
 :8086e472
-set dev Core Ultra Processors (Series 3) CSME IDE Redirection (IDE-R)
+set dev Core Ultra Processors (Series 3) CSME IDE-R
 goto 8086
 :8086e473
-set dev Core Ultra Processors (Series 3) CSME Keyboard and Text (KT) Redirection
+set dev Core Ultra Processors (Series 3) CSME KT-R
 goto 8086
 :8086e474
 set dev Core Ultra Processors (Series 3) CSME HECI #3 (CSE)
@@ -71554,10 +71788,10 @@ goto 8086
 set dev Core Ultra Processors (Series 3) I3C #1
 goto 8086
 :8086e47d
-set dev Core Ultra Processors (Series 3) Standalone xHCI Controller
+set dev Core Ultra Processors (Series 3) USB xHCI
 goto 8086
 :8086e47e
-set dev Core Ultra Processors (Series 3) Standalone USB Device Controller
+set dev Core Ultra Processors (Series 3) USB xDCI
 goto 8086
 :8086e47f
 set dev Core Ultra Processors (Series 3) Shared SRAM
@@ -71579,6 +71813,24 @@ set dev SSD 670p Series [Keystone Harbor]
 goto 8086
 :8086faf0
 set dev SSD 665p Series [Neptune Harbor Refresh]
+goto 8086
+:8086fd00
+set dev Core Processor (Series 3) 6C Host Bridge/DRAM Controller
+goto 8086
+:8086fd03
+set dev Core Processor (Series 3) 5C Host Bridge/DRAM Controller
+goto 8086
+:8086fd1d
+set dev Core Processor (Series 3) DTT
+goto 8086
+:8086fd2d
+set dev Core Processor (Series 3) IAA
+goto 8086
+:8086fd3e
+set dev Core Processor (Series 3) NPU
+goto 8086
+:8086fd7d
+set dev Core Processor (Series 3) PMT
 goto 8086
 :8086fd80
 set dev Wildcat Lake [Intel Graphics]
